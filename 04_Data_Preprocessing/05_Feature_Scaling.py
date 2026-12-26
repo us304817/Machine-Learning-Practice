@@ -1,5 +1,5 @@
-- # Standardization: Data ko scale karta hai taaki mean 0 aur standard deviation 1 ho.
-- # Normalization (Min-Max Scaling): Values ko 0 se 1 ke beech scale karta hai.
+# Standardization: Data ko scale karta hai taaki mean 0 aur standard deviation 1 ho.
+# Normalization (Min-Max Scaling): Values ko 0 se 1 ke beech scale karta hai.
 
 
 import pandas as pd
